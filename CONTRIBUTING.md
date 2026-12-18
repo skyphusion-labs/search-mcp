@@ -36,6 +36,16 @@ Thanks for helping improve search-mcp.
 
 See the PR template checklist. Maintainers cut releases; do not bump version or CHANGELOG unless asked.
 
+### Merging
+
+- `main` merges through a GitHub merge queue (squash). When your PR is approved and green,
+  use "Merge when ready" (add it to the queue).
+- Do not rebase or update an approved PR just to bring it up to date. The queue tests it on
+  the latest `main`.
+- The required checks (`ci` and `coverage`) run twice: on the PR, and on the queue's merge
+  group. If a merge group fails, it leaves the queue and `main` does not change.
+- An approval is required at the PR's head. A push after approval needs a new approval.
+
 ## Sign your work
 
 Sign off commits with `git commit -s` ([Developer Certificate of Origin](https://developercertificate.org/)).
